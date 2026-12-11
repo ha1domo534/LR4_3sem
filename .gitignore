@@ -1,0 +1,9 @@
+build/
+bin/
+*.bin
+*.json
+*.out
+*.profraw
+*.profdata
+~*
+*.lock*
